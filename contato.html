@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste Grátis - GestJus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stylo/styles.css">
+</head>
+<body class="auth-page">
+    
+    <div class="auth-layout">
+        <div class="auth-left">
+            <a href="index.html" class="auth-logo">GESTJUS <span class="logo-icon">⚖️</span></a>
+            
+            <div class="auth-left-content fade-in-up">
+                <h1>O único Software Jurídico com Integrações Nativas para uma gestão completa</h1>
+                <p>Centralize toda a sua gestão na plataforma que integra, de forma nativa, os 7 subsistemas essenciais para escritórios de advocacia.</p>
+                
+                <div class="auth-slider-dots">
+                    <span class="active"></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+            
+            <div class="auth-left-image"></div>
+        </div>
+
+        <div class="auth-right">
+            <div class="auth-form-wrapper fade-in">
+                <div class="auth-progress">
+                    <div class="progress-step active"></div>
+                    <div class="progress-step"></div>
+                    <div class="progress-step"></div>
+                    <div class="progress-step"></div>
+                </div>
+
+                <div class="auth-header">
+                    <h2>Comece agora o seu teste gratuito de 7 dias com a GESTJUS!</h2>
+                    <p>Preencha seus dados e aproveite todos os recursos da plataforma durante o período de teste, sem compromisso.</p>
+                </div>
+
+                <div class="auth-form-container">
+                    <h3 class="form-section-title">Informações Pessoais</h3>
+                    
+                    <form action="#" method="POST">
+                        <div class="form-group form-group-full">
+                            <label for="nome">Nome completo*</label>
+                            <input type="text" id="nome" placeholder="Informe o nome completo" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="celular">Celular*</label>
+                                <input type="tel" id="celular" placeholder="(99) 99999-9999" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-mail*</label>
+                                <input type="email" id="email" placeholder="Informe seu e-mail" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="senha">Senha*</label>
+                                <input type="password" id="senha" placeholder="******" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="confirma_senha">Confirme sua senha*</label>
+                                <input type="password" id="confirma_senha" placeholder="******" required>
+                            </div>
+                        </div>
+
+                        <div class="recaptcha-mock">
+                            <label class="checkbox-container">
+                                <input type="checkbox" required>
+                                <span class="checkmark"></span>
+                                Não sou um robô
+                            </label>
+                            <div class="recaptcha-logo">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="#4285f4"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm5 11h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/></svg>
+                                <span>reCAPTCHA</span>
+                            </div>
+                        </div>
+
+                        <button type="button" class="btn-primary-pricing btn-auth">Próximo passo</button>
+                        
+                        <div class="auth-footer">
+                            Já possui conta? <a href="https://gestjus.com.br/" target="_blank">Fazer login.</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
