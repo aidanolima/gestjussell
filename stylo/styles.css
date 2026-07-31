@@ -1114,29 +1114,26 @@ footer {
     .footer-grid { grid-template-columns: repeat(2, 1fr); }
     .carousel-wrapper { padding: 0 30px; }
     
-    .pricing-grid { grid-template-columns: repeat(2, 1fr); }
-    .pricing-card-featured { transform: scale(1); } 
-    .pricing-card-featured:hover { transform: translateY(-5px); }
-    
-    .auth-page { height: auto; overflow: auto; }
-    .auth-layout { flex-direction: column; height: auto; }
-    .auth-left { padding: 3rem 2rem; min-height: 50vh; }
-    .auth-left-content { margin-top: 2rem; }
-    .auth-left-content h1 { font-size: 2.2rem; }
-    .auth-right { padding: 4rem 2rem 3rem; }
-    .form-row { flex-direction: column; gap: 1.5rem; }
+    .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* Aqui é onde a mágica das 4 colunas acontece */
+    gap: 2rem;
+    align-items: stretch;
 }
 
-@media (max-width: 768px) {
-    .nav-links, .header-actions { display: none; }
-    .hamburger { display: flex; }
-    
-    .mobile-only {
-        display: block;
-        margin-top: 1rem;
-        padding-top: 1rem;
-        border-top: 1px solid rgba(255, 255, 255, 0.1);
+/* Para telas médias (Tablets/Notebooks pequenos) - exibe 2 colunas */
+@media (max-width: 1024px) {
+    .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
+}
+
+/* Para telas pequenas (Celulares) - exibe 1 coluna empilhada */
+@media (max-width: 768px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+}
 
     #hero h1 { font-size: 2.5rem; }
     #hero { padding-top: 8rem; padding-bottom: 4rem; text-align: center;}
@@ -1150,4 +1147,37 @@ footer {
     
     .carousel-btn { width: 35px; height: 35px; font-size: 1rem; }
     .carousel-caption { font-size: 1.1rem; padding: 40px 15px 15px; }
+}
+
+/* =========================================
+   FORÇAR 4 COLUNAS NA SEÇÃO DE PREÇOS
+   ========================================= */
+
+/* 1. Aumentar a largura do container só na seção de preços para caber os 4 cards */
+#precos .container {
+    max-width: 1250px !important;
+    width: 95%;
+    margin: 0 auto;
+}
+
+/* 2. Forçar o Grid a exibir 4 colunas com tamanho igual */
+.pricing-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 1.5rem !important; /* Diminuí um pouco o vão entre eles para encaixar melhor */
+    align-items: stretch;
+}
+
+/* 3. Responsividade: Telas médias (Tablets e Notebooks pequenos) */
+@media (max-width: 1150px) {
+    .pricing-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}
+
+/* 4. Responsividade: Celulares */
+@media (max-width: 768px) {
+    .pricing-grid {
+        grid-template-columns: 1fr !important;
+    }
 }
